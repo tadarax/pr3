@@ -25,5 +25,5 @@ public class PR3 {
             System.out.println("число num1 меньше числа num2");
         }
         else{
-            System.out.println("числа нам1 и num2 равны");
+            System.out.println("числа num1 и num2 равны");
         }
